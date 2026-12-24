@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it with a link to pronoslab.com."
+title: "PronosLab football predictions sealed before kick-off"
+type: dataset
+authors:
+  - name: PronosLab
+    website: "https://pronoslab.com"
+url: "https://pronoslab.com/en/open-data"
+repository-code: "https://github.com/pronoslab/football-predictions"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-24"
+keywords: [football, soccer, predictions, probabilities, calibration, forecasting, open data]

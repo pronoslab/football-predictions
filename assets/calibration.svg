@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-labelledby="t" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Predicted and observed hit rate by probability of the favourite</title>
+<rect width="760" height="470" fill="#ffffff"/>
+<text x="24" y="32" font-size="19" font-weight="700" fill="#1A1A1A">When we say 60%, does it happen 60% of the time?</text>
+<rect x="24" y="47" width="13" height="13" fill="#B8BCC2"/><text x="43" y="58" font-size="14" fill="#1A1A1A">Predicted</text>
+<rect x="124" y="47" width="13" height="13" fill="#1F7A3D"/><text x="143" y="58" font-size="14" fill="#1A1A1A">Observed, with 95% interval</text>
+<line x1="70" x2="730" y1="392.0" y2="392.0" stroke="#E3E5E8"/><text x="60" y="397.0" font-size="13" text-anchor="end" fill="#55595F">0%</text>
+<line x1="70" x2="730" y1="328.8" y2="328.8" stroke="#E3E5E8"/><text x="60" y="333.8" font-size="13" text-anchor="end" fill="#55595F">20%</text>
+<line x1="70" x2="730" y1="265.6" y2="265.6" stroke="#E3E5E8"/><text x="60" y="270.6" font-size="13" text-anchor="end" fill="#55595F">40%</text>
+<line x1="70" x2="730" y1="202.4" y2="202.4" stroke="#E3E5E8"/><text x="60" y="207.4" font-size="13" text-anchor="end" fill="#55595F">60%</text>
+<line x1="70" x2="730" y1="139.2" y2="139.2" stroke="#E3E5E8"/><text x="60" y="144.2" font-size="13" text-anchor="end" fill="#55595F">80%</text>
+<line x1="70" x2="730" y1="76.0" y2="76.0" stroke="#E3E5E8"/><text x="60" y="81.0" font-size="13" text-anchor="end" fill="#55595F">100%</text>
+<rect x="97.0" y="271.9" width="36" height="120.1" fill="#B8BCC2"/>
+<rect x="139.0" y="298.5" width="36" height="93.5" fill="#1F7A3D"/>
+<path d="M157.0 320.6V272.6M152.0 320.6h10M152.0 272.6h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
+<text x="115.0" y="264.9" font-size="12" text-anchor="middle" fill="#55595F">38</text>
+<text x="157.0" y="265.6" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1A1A">30</text>
+<text x="136.0" y="413" font-size="13" text-anchor="middle" fill="#1A1A1A">under 40%</text>
+<text x="136.0" y="430" font-size="12" text-anchor="middle" fill="#55595F">135 matches</text>
+<rect x="229.0" y="251.1" width="36" height="140.9" fill="#B8BCC2"/>
+<rect x="271.0" y="259.6" width="36" height="132.4" fill="#1F7A3D"/>
+<path d="M289.0 275.1V243.8M284.0 275.1h10M284.0 243.8h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
+<text x="247.0" y="244.1" font-size="12" text-anchor="middle" fill="#55595F">45</text>
+<text x="289.0" y="236.8" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1A1A">42</text>
+<text x="268.0" y="413" font-size="13" text-anchor="middle" fill="#1A1A1A">40-50%</text>
+<text x="268.0" y="430" font-size="12" text-anchor="middle" fill="#55595F">382 matches</text>
+<rect x="361.0" y="219.5" width="36" height="172.5" fill="#B8BCC2"/>
+<rect x="403.0" y="211.9" width="36" height="180.1" fill="#1F7A3D"/>
+<path d="M421.0 232.1V192.6M416.0 232.1h10M416.0 192.6h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
+<text x="379.0" y="212.5" font-size="12" text-anchor="middle" fill="#55595F">55</text>
+<text x="421.0" y="185.6" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1A1A">57</text>
+<text x="400.0" y="413" font-size="13" text-anchor="middle" fill="#1A1A1A">50-60%</text>
+<text x="400.0" y="430" font-size="12" text-anchor="middle" fill="#55595F">237 matches</text>
+<rect x="493.0" y="187.5" width="36" height="204.5" fill="#B8BCC2"/>
+<rect x="535.0" y="197.7" width="36" height="194.3" fill="#1F7A3D"/>
+<path d="M553.0 224.5V172.4M548.0 224.5h10M548.0 172.4h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
+<text x="511.0" y="180.5" font-size="12" text-anchor="middle" fill="#55595F">65</text>
+<text x="553.0" y="165.4" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1A1A">62</text>
+<text x="532.0" y="413" font-size="13" text-anchor="middle" fill="#1A1A1A">60-70%</text>
+<text x="532.0" y="430" font-size="12" text-anchor="middle" fill="#55595F">130 matches</text>
+<rect x="625.0" y="147.4" width="36" height="244.6" fill="#B8BCC2"/>
+<rect x="667.0" y="145.5" width="36" height="246.5" fill="#1F7A3D"/>
+<path d="M685.0 171.1V125.0M680.0 171.1h10M680.0 125.0h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
+<text x="643.0" y="140.4" font-size="12" text-anchor="middle" fill="#55595F">77</text>
+<text x="685.0" y="118.0" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1A1A">78</text>
+<text x="664.0" y="413" font-size="13" text-anchor="middle" fill="#1A1A1A">70% or more</text>
+<text x="664.0" y="430" font-size="12" text-anchor="middle" fill="#55595F">123 matches</text>
+<text x="400.0" y="456" font-size="13" text-anchor="middle" fill="#55595F">Probability given to the favourite. Source: PronosLab, CC BY 4.0</text></svg>

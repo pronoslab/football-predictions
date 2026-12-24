@@ -1,0 +1,35 @@
+name: Daily update
+on:
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/update.yml"]
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/update.py
+      - run: python scripts/verify.py
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data assets README.md HUGGINGFACE.md
+          git diff --cached --quiet || (git commit -m "Data update $(date -u +%F)" && git push)
+      - name: Copy to Hugging Face
+        if: env.HF_TOKEN != ''
+        run: |
+          pip install -q "huggingface_hub>=0.25"
+          python scripts/push_hf.py
