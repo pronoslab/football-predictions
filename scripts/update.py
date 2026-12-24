@@ -86,7 +86,7 @@ def figures(s, seals):
     rows = "\n".join(f"| {b['favourite_probability']} | {b['matches']:,} | {b['predicted_pct']}% | {b['observed_pct']}% | {b['ci95_low']}–{b['ci95_high']}% |" for b in s["calibration"])
     return f"""Matches from {s['from']} to {s['to']}. Only predictions sealed before kick-off count.
 
-| | |
+| Measure | Value |
 | --- | --- |
 | Predictions sealed and settled | {s['sealed_before_kickoff']:,} |
 | Correct (home, draw or away) | {s['hits_1x2']:,} ({s['hit_rate_pct']}%, 95% interval {s['ci95_low']}–{s['ci95_high']}%) |

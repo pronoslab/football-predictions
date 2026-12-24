@@ -13,7 +13,7 @@ Match probabilities for European football, published before kick-off, with every
 <!-- figures -->
 Matches from 2026-11-06 to 2026-12-22. Only predictions sealed before kick-off count.
 
-| | |
+| Measure | Value |
 | --- | --- |
 | Predictions sealed and settled | 1,007 |
 | Correct (home, draw or away) | 511 (50.7%, 95% interval 47.7–53.8%) |
