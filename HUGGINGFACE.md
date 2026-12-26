@@ -42,7 +42,7 @@ Matches from 2026-11-06 to 2026-12-22. Only predictions sealed before kick-off c
 | Always picking the home team | 42.9% |
 | Brier score (lower is better; equal thirds = 0.667) | 0.591 |
 | Competitions | 22 |
-| Seals in the chain | 1,565 |
+| Seals in the chain | 1,583 |
 
 ![Predicted and observed hit rate](https://huggingface.co/datasets/pronoslab/football-predictions/resolve/main/assets/calibration.svg)
 
