@@ -32,26 +32,26 @@ Match probabilities for European football, published before kick-off, with every
 ## Track record
 
 <!-- figures -->
-Matches from 2026-11-06 to 2026-12-22. Only predictions sealed before kick-off count.
+Matches from 2026-11-06 to 2026-12-26. Only predictions sealed before kick-off count.
 
 | Measure | Value |
 | --- | --- |
-| Predictions sealed and settled | 1,007 |
-| Correct (home, draw or away) | 511 (50.7%, 95% interval 47.7–53.8%) |
-| Wrong | 496 |
-| Always picking the home team | 42.9% |
-| Brier score (lower is better; equal thirds = 0.667) | 0.591 |
+| Predictions sealed and settled | 1,032 |
+| Correct (home, draw or away) | 520 (50.4%, 95% interval 47.3–53.4%) |
+| Wrong | 512 |
+| Always picking the home team | 42.4% |
+| Brier score (lower is better; equal thirds = 0.667) | 0.594 |
 | Competitions | 22 |
-| Seals in the chain | 1,583 |
+| Seals in the chain | 1,598 |
 
 ![Predicted and observed hit rate](https://huggingface.co/datasets/pronoslab/football-predictions/resolve/main/assets/calibration.svg)
 
 | Probability of the favourite | Matches | Predicted | Observed | 95% interval |
 | --- | --- | --- | --- | --- |
-| under 40% | 135 | 38.0% | 29.6% | 22.6–37.8% |
-| 40-50% | 382 | 44.6% | 41.9% | 37.0–46.9% |
-| 50-60% | 237 | 54.6% | 57.0% | 50.6–63.1% |
-| 60-70% | 130 | 64.7% | 61.5% | 53.0–69.5% |
+| under 40% | 138 | 38.0% | 29.7% | 22.7–37.8% |
+| 40-50% | 394 | 44.7% | 41.9% | 37.1–46.8% |
+| 50-60% | 244 | 54.6% | 56.1% | 49.9–62.2% |
+| 60-70% | 133 | 64.6% | 60.9% | 52.4–68.8% |
 | 70% or more | 123 | 77.4% | 78.0% | 69.9–84.5% |
 <!-- /figures -->
 
