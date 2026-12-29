@@ -1,18 +1,18 @@
 {
   "from": "2026-11-06",
-  "to": "2026-12-27",
-  "settled": 1061,
-  "sealed_before_kickoff": 1049,
+  "to": "2026-12-28",
+  "settled": 1064,
+  "sealed_before_kickoff": 1052,
   "excluded_without_valid_seal": 12,
-  "hits_1x2": 526,
-  "misses_1x2": 523,
-  "hit_rate_pct": 50.1,
-  "ci95_low": 47.1,
+  "hits_1x2": 528,
+  "misses_1x2": 524,
+  "hit_rate_pct": 50.2,
+  "ci95_low": 47.2,
   "ci95_high": 53.2,
   "always_home_pct": 42.4,
   "draws_pct": 26.7,
   "draws_picked": 0,
-  "brier": 0.5952,
+  "brier": 0.5946,
   "brier_equal_thirds": 0.6667,
   "calibration": [
     {
@@ -25,19 +25,19 @@
     },
     {
       "favourite_probability": "40-50%",
-      "matches": 402,
+      "matches": 403,
       "predicted_pct": 44.6,
-      "observed_pct": 41.5,
-      "ci95_low": 36.8,
-      "ci95_high": 46.4
+      "observed_pct": 41.4,
+      "ci95_low": 36.7,
+      "ci95_high": 46.3
     },
     {
       "favourite_probability": "50-60%",
-      "matches": 248,
+      "matches": 249,
       "predicted_pct": 54.6,
-      "observed_pct": 56.0,
-      "ci95_low": 49.8,
-      "ci95_high": 62.1
+      "observed_pct": 56.2,
+      "ci95_low": 50.0,
+      "ci95_high": 62.2
     },
     {
       "favourite_probability": "60-70%",
@@ -49,11 +49,11 @@
     },
     {
       "favourite_probability": "70% or more",
-      "matches": 123,
+      "matches": 124,
       "predicted_pct": 77.4,
-      "observed_pct": 78.0,
-      "ci95_low": 69.9,
-      "ci95_high": 84.5
+      "observed_pct": 78.2,
+      "ci95_low": 70.2,
+      "ci95_high": 84.6
     }
   ],
   "competitions": [
@@ -138,6 +138,14 @@
       "ci95_high": 64.9
     },
     {
+      "competition": "Primeira Liga",
+      "matches": 47,
+      "hits": 24,
+      "hit_rate_pct": 51.1,
+      "ci95_low": 37.2,
+      "ci95_high": 64.7
+    },
+    {
       "competition": "2. Bundesliga",
       "matches": 45,
       "hits": 25,
@@ -160,14 +168,6 @@
       "hit_rate_pct": 48.9,
       "ci95_low": 35.0,
       "ci95_high": 63.0
-    },
-    {
-      "competition": "Primeira Liga",
-      "matches": 44,
-      "hits": 22,
-      "hit_rate_pct": 50.0,
-      "ci95_low": 35.8,
-      "ci95_high": 64.2
     },
     {
       "competition": "Champions League",
