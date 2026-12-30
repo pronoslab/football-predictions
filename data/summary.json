@@ -1,51 +1,51 @@
 {
   "from": "2026-11-06",
-  "to": "2026-12-28",
-  "settled": 1064,
-  "sealed_before_kickoff": 1052,
+  "to": "2026-12-29",
+  "settled": 1081,
+  "sealed_before_kickoff": 1069,
   "excluded_without_valid_seal": 12,
-  "hits_1x2": 528,
-  "misses_1x2": 524,
-  "hit_rate_pct": 50.2,
-  "ci95_low": 47.2,
-  "ci95_high": 53.2,
-  "always_home_pct": 42.4,
-  "draws_pct": 26.7,
+  "hits_1x2": 535,
+  "misses_1x2": 534,
+  "hit_rate_pct": 50.0,
+  "ci95_low": 47.1,
+  "ci95_high": 53.0,
+  "always_home_pct": 42.2,
+  "draws_pct": 26.8,
   "draws_picked": 0,
-  "brier": 0.5946,
+  "brier": 0.5957,
   "brier_equal_thirds": 0.6667,
   "calibration": [
     {
       "favourite_probability": "under 40%",
-      "matches": 140,
+      "matches": 142,
       "predicted_pct": 37.9,
-      "observed_pct": 30.0,
-      "ci95_low": 23.0,
-      "ci95_high": 38.0
+      "observed_pct": 29.6,
+      "ci95_low": 22.7,
+      "ci95_high": 37.5
     },
     {
       "favourite_probability": "40-50%",
-      "matches": 403,
+      "matches": 410,
       "predicted_pct": 44.6,
-      "observed_pct": 41.4,
-      "ci95_low": 36.7,
-      "ci95_high": 46.3
+      "observed_pct": 41.7,
+      "ci95_low": 37.0,
+      "ci95_high": 46.5
     },
     {
       "favourite_probability": "50-60%",
-      "matches": 249,
+      "matches": 253,
       "predicted_pct": 54.6,
-      "observed_pct": 56.2,
-      "ci95_low": 50.0,
-      "ci95_high": 62.2
+      "observed_pct": 55.7,
+      "ci95_low": 49.6,
+      "ci95_high": 61.7
     },
     {
       "favourite_probability": "60-70%",
-      "matches": 136,
+      "matches": 140,
       "predicted_pct": 64.6,
-      "observed_pct": 60.3,
-      "ci95_low": 51.9,
-      "ci95_high": 68.1
+      "observed_pct": 60.0,
+      "ci95_low": 51.7,
+      "ci95_high": 67.7
     },
     {
       "favourite_probability": "70% or more",
@@ -59,11 +59,19 @@
   "competitions": [
     {
       "competition": "Championship",
-      "matches": 106,
-      "hits": 46,
-      "hit_rate_pct": 43.4,
-      "ci95_low": 34.4,
-      "ci95_high": 52.9
+      "matches": 118,
+      "hits": 51,
+      "hit_rate_pct": 43.2,
+      "ci95_low": 34.6,
+      "ci95_high": 52.2
+    },
+    {
+      "competition": "Premier League",
+      "matches": 82,
+      "hits": 40,
+      "hit_rate_pct": 48.8,
+      "ci95_low": 38.3,
+      "ci95_high": 59.4
     },
     {
       "competition": "Serie B",
@@ -72,14 +80,6 @@
       "hit_rate_pct": 41.2,
       "ci95_low": 31.1,
       "ci95_high": 52.2
-    },
-    {
-      "competition": "Premier League",
-      "matches": 79,
-      "hits": 39,
-      "hit_rate_pct": 49.4,
-      "ci95_low": 38.6,
-      "ci95_high": 60.2
     },
     {
       "competition": "LaLiga Hypermotion",
@@ -139,11 +139,11 @@
     },
     {
       "competition": "Primeira Liga",
-      "matches": 47,
-      "hits": 24,
-      "hit_rate_pct": 51.1,
-      "ci95_low": 37.2,
-      "ci95_high": 64.7
+      "matches": 49,
+      "hits": 25,
+      "hit_rate_pct": 51.0,
+      "ci95_low": 37.5,
+      "ci95_high": 64.4
     },
     {
       "competition": "2. Bundesliga",
