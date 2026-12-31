@@ -1,51 +1,51 @@
 {
   "from": "2026-11-06",
-  "to": "2026-12-29",
-  "settled": 1081,
-  "sealed_before_kickoff": 1069,
+  "to": "2026-12-30",
+  "settled": 1089,
+  "sealed_before_kickoff": 1077,
   "excluded_without_valid_seal": 12,
-  "hits_1x2": 535,
-  "misses_1x2": 534,
-  "hit_rate_pct": 50.0,
-  "ci95_low": 47.1,
-  "ci95_high": 53.0,
-  "always_home_pct": 42.2,
+  "hits_1x2": 540,
+  "misses_1x2": 537,
+  "hit_rate_pct": 50.1,
+  "ci95_low": 47.2,
+  "ci95_high": 53.1,
+  "always_home_pct": 42.0,
   "draws_pct": 26.8,
   "draws_picked": 0,
-  "brier": 0.5957,
+  "brier": 0.5947,
   "brier_equal_thirds": 0.6667,
   "calibration": [
     {
       "favourite_probability": "under 40%",
-      "matches": 142,
+      "matches": 144,
       "predicted_pct": 37.9,
-      "observed_pct": 29.6,
-      "ci95_low": 22.7,
-      "ci95_high": 37.5
+      "observed_pct": 29.2,
+      "ci95_low": 22.4,
+      "ci95_high": 37.1
     },
     {
       "favourite_probability": "40-50%",
-      "matches": 410,
+      "matches": 412,
       "predicted_pct": 44.6,
       "observed_pct": 41.7,
-      "ci95_low": 37.0,
-      "ci95_high": 46.5
+      "ci95_low": 37.1,
+      "ci95_high": 46.6
     },
     {
       "favourite_probability": "50-60%",
-      "matches": 253,
+      "matches": 256,
       "predicted_pct": 54.6,
-      "observed_pct": 55.7,
-      "ci95_low": 49.6,
-      "ci95_high": 61.7
+      "observed_pct": 56.2,
+      "ci95_low": 50.1,
+      "ci95_high": 62.2
     },
     {
       "favourite_probability": "60-70%",
-      "matches": 140,
+      "matches": 141,
       "predicted_pct": 64.6,
-      "observed_pct": 60.0,
-      "ci95_low": 51.7,
-      "ci95_high": 67.7
+      "observed_pct": 60.3,
+      "ci95_low": 52.0,
+      "ci95_high": 68.0
     },
     {
       "favourite_probability": "70% or more",
@@ -67,11 +67,11 @@
     },
     {
       "competition": "Premier League",
-      "matches": 82,
-      "hits": 40,
-      "hit_rate_pct": 48.8,
-      "ci95_low": 38.3,
-      "ci95_high": 59.4
+      "matches": 89,
+      "hits": 45,
+      "hit_rate_pct": 50.6,
+      "ci95_low": 40.4,
+      "ci95_high": 60.7
     },
     {
       "competition": "Serie B",
@@ -139,11 +139,11 @@
     },
     {
       "competition": "Primeira Liga",
-      "matches": 49,
+      "matches": 50,
       "hits": 25,
-      "hit_rate_pct": 51.0,
-      "ci95_low": 37.5,
-      "ci95_high": 64.4
+      "hit_rate_pct": 50.0,
+      "ci95_low": 36.6,
+      "ci95_high": 63.4
     },
     {
       "competition": "2. Bundesliga",

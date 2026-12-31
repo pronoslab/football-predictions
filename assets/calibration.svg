@@ -11,33 +11,33 @@
 <line x1="70" x2="730" y1="139.2" y2="139.2" stroke="#E3E5E8"/><text x="60" y="144.2" font-size="13" text-anchor="end" fill="#55595F">80%</text>
 <line x1="70" x2="730" y1="76.0" y2="76.0" stroke="#E3E5E8"/><text x="60" y="81.0" font-size="13" text-anchor="end" fill="#55595F">100%</text>
 <rect x="97.0" y="272.2" width="36" height="119.8" fill="#B8BCC2"/>
-<rect x="139.0" y="298.5" width="36" height="93.5" fill="#1F7A3D"/>
-<path d="M157.0 320.3V273.5M152.0 320.3h10M152.0 273.5h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
+<rect x="139.0" y="299.7" width="36" height="92.3" fill="#1F7A3D"/>
+<path d="M157.0 321.2V274.8M152.0 321.2h10M152.0 274.8h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
 <text x="115.0" y="265.2" font-size="12" text-anchor="middle" fill="#55595F">38</text>
-<text x="157.0" y="266.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1A1A">30</text>
+<text x="157.0" y="267.8" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1A1A">29</text>
 <text x="136.0" y="413" font-size="13" text-anchor="middle" fill="#1A1A1A">under 40%</text>
-<text x="136.0" y="430" font-size="12" text-anchor="middle" fill="#55595F">142 matches</text>
+<text x="136.0" y="430" font-size="12" text-anchor="middle" fill="#55595F">144 matches</text>
 <rect x="229.0" y="251.1" width="36" height="140.9" fill="#B8BCC2"/>
 <rect x="271.0" y="260.2" width="36" height="131.8" fill="#1F7A3D"/>
-<path d="M289.0 275.1V245.1M284.0 275.1h10M284.0 245.1h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
+<path d="M289.0 274.8V244.7M284.0 274.8h10M284.0 244.7h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
 <text x="247.0" y="244.1" font-size="12" text-anchor="middle" fill="#55595F">45</text>
-<text x="289.0" y="238.1" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1A1A">42</text>
+<text x="289.0" y="237.7" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1A1A">42</text>
 <text x="268.0" y="413" font-size="13" text-anchor="middle" fill="#1A1A1A">40-50%</text>
-<text x="268.0" y="430" font-size="12" text-anchor="middle" fill="#55595F">410 matches</text>
+<text x="268.0" y="430" font-size="12" text-anchor="middle" fill="#55595F">412 matches</text>
 <rect x="361.0" y="219.5" width="36" height="172.5" fill="#B8BCC2"/>
-<rect x="403.0" y="216.0" width="36" height="176.0" fill="#1F7A3D"/>
-<path d="M421.0 235.3V197.0M416.0 235.3h10M416.0 197.0h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
+<rect x="403.0" y="214.4" width="36" height="177.6" fill="#1F7A3D"/>
+<path d="M421.0 233.7V195.4M416.0 233.7h10M416.0 195.4h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
 <text x="379.0" y="212.5" font-size="12" text-anchor="middle" fill="#55595F">55</text>
-<text x="421.0" y="190.0" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1A1A">56</text>
+<text x="421.0" y="188.4" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1A1A">56</text>
 <text x="400.0" y="413" font-size="13" text-anchor="middle" fill="#1A1A1A">50-60%</text>
-<text x="400.0" y="430" font-size="12" text-anchor="middle" fill="#55595F">253 matches</text>
+<text x="400.0" y="430" font-size="12" text-anchor="middle" fill="#55595F">256 matches</text>
 <rect x="493.0" y="187.9" width="36" height="204.1" fill="#B8BCC2"/>
-<rect x="535.0" y="202.4" width="36" height="189.6" fill="#1F7A3D"/>
-<path d="M553.0 228.6V178.1M548.0 228.6h10M548.0 178.1h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
+<rect x="535.0" y="201.5" width="36" height="190.5" fill="#1F7A3D"/>
+<path d="M553.0 227.7V177.1M548.0 227.7h10M548.0 177.1h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
 <text x="511.0" y="180.9" font-size="12" text-anchor="middle" fill="#55595F">65</text>
-<text x="553.0" y="171.1" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1A1A">60</text>
+<text x="553.0" y="170.1" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1A1A">60</text>
 <text x="532.0" y="413" font-size="13" text-anchor="middle" fill="#1A1A1A">60-70%</text>
-<text x="532.0" y="430" font-size="12" text-anchor="middle" fill="#55595F">140 matches</text>
+<text x="532.0" y="430" font-size="12" text-anchor="middle" fill="#55595F">141 matches</text>
 <rect x="625.0" y="147.4" width="36" height="244.6" fill="#B8BCC2"/>
 <rect x="667.0" y="144.9" width="36" height="247.1" fill="#1F7A3D"/>
 <path d="M685.0 170.2V124.7M680.0 170.2h10M680.0 124.7h10" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
