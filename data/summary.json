@@ -1,18 +1,18 @@
 {
   "from": "2026-11-06",
-  "to": "2026-12-30",
-  "settled": 1089,
-  "sealed_before_kickoff": 1077,
+  "to": "2027-01-01",
+  "settled": 1090,
+  "sealed_before_kickoff": 1078,
   "excluded_without_valid_seal": 12,
   "hits_1x2": 540,
-  "misses_1x2": 537,
+  "misses_1x2": 538,
   "hit_rate_pct": 50.1,
-  "ci95_low": 47.2,
+  "ci95_low": 47.1,
   "ci95_high": 53.1,
   "always_home_pct": 42.0,
   "draws_pct": 26.8,
   "draws_picked": 0,
-  "brier": 0.5947,
+  "brier": 0.595,
   "brier_equal_thirds": 0.6667,
   "calibration": [
     {
@@ -25,11 +25,11 @@
     },
     {
       "favourite_probability": "40-50%",
-      "matches": 412,
+      "matches": 413,
       "predicted_pct": 44.6,
-      "observed_pct": 41.7,
-      "ci95_low": 37.1,
-      "ci95_high": 46.6
+      "observed_pct": 41.6,
+      "ci95_low": 37.0,
+      "ci95_high": 46.5
     },
     {
       "favourite_probability": "50-60%",
@@ -59,11 +59,11 @@
   "competitions": [
     {
       "competition": "Championship",
-      "matches": 118,
+      "matches": 119,
       "hits": 51,
-      "hit_rate_pct": 43.2,
-      "ci95_low": 34.6,
-      "ci95_high": 52.2
+      "hit_rate_pct": 42.9,
+      "ci95_low": 34.3,
+      "ci95_high": 51.8
     },
     {
       "competition": "Premier League",
